@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this skill or CLI toolkit in your research workflow, please cite it as below."
+type: software
+title: "Scientific Discovery Funnel: A 5-Stage Zero-GPU Pre-Registration, Falsification, and Wedge-Mining Toolkit"
+version: "1.1.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/scientific-discovery-funnel"
+url: "https://github.com/chengqing198-lang/scientific-discovery-funnel"
+abstract: "Deterministic 5-stage (F0-F4) zero-GPU pre-registration, prior-art scoop-delta, oracle regret & variance ceiling, test-label-flip leakage audit, and PIVOT wedge-mining CLI and agent skill."
+authors:
+  - family-names: "Wang"
+    given-names: "Chenchen"
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+keywords:
+  - scientific-discovery
+  - pre-registration
+  - falsification
+  - leakage-audit
+  - oracle-regret
+  - agent-skill
